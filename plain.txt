@@ -1,0 +1,23 @@
+📁 Files to Upload:
+├── data/
+│   ├── politifact_real.csv
+│   ├── politifact_fake.csv
+│   ├── gossipcop_real.csv
+│   └── gossipcop_fake.csv
+├── src/
+│   ├── 1_data_preprocessing.py
+│   ├── 2_bert_embeddings.py
+│   ├── 3_train_proposed.py
+│   ├── 4_ablation_studies.py
+│   └── 5_visualization.py
+├── figures/
+│   ├── figure1_architecture.png
+│   ├── ablation_comparison.png
+│   ├── pca_hidden.png
+│   └── activation_gates.png
+├── models/
+│   └── best_model.pth
+├── results/
+│   └── ablation_results.csv
+├── requirements.txt
+└── README.md
